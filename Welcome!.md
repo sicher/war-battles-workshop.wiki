@@ -1,4 +1,4 @@
-# Welcome to the Defold war-battles Workshop!
+Welcome to the Defold war-battles Workshop!
 
 Below are links to information about the workshop, where to find assets etc.
 
