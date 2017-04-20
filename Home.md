@@ -1,3 +1,7 @@
 # Welcome to the Defold war-battles Workshop!
 
-You find the event page here: https://www.eventbrite.com/e/game-development-and-defold-workshop-at-king-tickets-32051193984
+Below are links to information about the workshop, where to find assets etc.
+
+- The war-battles asset pack can be downloaded [here](https://github.com/defold/defold-examples/releases/download/0.2.0/war-battles.zip).
+- Download the workshop presentation PDF.
+- The event page [is here](https://www.eventbrite.com/e/game-development-and-defold-workshop-at-king-tickets-32051193984)
